@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jinnan He</title>
+  <meta name="description" content="Academic homepage of Jinnan He — Generative Modeling, Statistical Machine Learning, Probabilistic Inference, and Learning-Based Optimization." />
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <div class="container">
+    <nav class="top-nav">
+      <a class="brand" href="./">Jinnan He</a>
+      <div class="nav-links">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#background">Background</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+      <div class="hero-text">
+        <h1>Jinnan He</h1>
+        <p class="hero-subtitle">
+          Research Collaborator, Northwestern University (Remote)<br />
+          Data Science &amp; Information Technology, Tsinghua University
+        </p>
+        <p>
+          I am a researcher interested in <strong>generative modeling</strong>, <strong>probabilistic inference</strong>, and <strong>statistical machine learning</strong>, with applications to online state filtering, mixed-integer optimization, and privacy-preserving data synthesis. I am applying for Ph.D. programs for Fall 2027.
+        </p>
+        <div class="hero-links">
+          <a class="btn btn-primary" href="mailto:jinnanhe25@gmail.com">Email</a>
+          <!-- 后续如有个人 CV PDF、Google Scholar 或 GitHub，取消下面注释并替换为你的真实链接 -->
+          <!-- <a class="btn" href="./assets/CV_JinnanHe.pdf" target="_blank">CV</a> -->
+          <!-- <a class="btn" href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank">Google Scholar</a> -->
+          <!-- <a class="btn" href="https://github.com/YOUR_USERNAME" target="_blank">GitHub</a> -->
+        </div>
+      </div>
+
+      <!-- 如果想放个人证件照/生活照：把照片放到 assets/images/profile.jpg，然后取消 img 标签注释并删掉 span -->
+      <div class="avatar-box" aria-label="Jinnan He">
+        <!-- <img src="./assets/images/profile.jpg" alt="Jinnan He" /> -->
+        <span>JH</span>
+      </div>
+    </header>
+
+    <!-- Research Interests -->
+    <section id="research">
+      <h2>Research Interests</h2>
+      <p>
+        My research focuses on designing principled algorithms and validating them empirically on challenging dynamic and structured data problems. Currently, I work with Prof. Naichen Shi (Northwestern University) on flow-based Bayesian filtering and diffusion-guided mixed-integer optimization. Previously, I completed my master's research in the SmartORAgent Lab at Tsinghua University advised by Prof. Wai Kin (Victor) Chan.
+      </p>
+      <div class="tags">
+        <span class="tag">Generative Modeling</span>
+        <span class="tag">Bayesian / Online Filtering</span>
+        <span class="tag">Statistical Machine Learning</span>
+        <span class="tag">Learning-Based Optimization</span>
+        <span class="tag">Privacy-Preserving ML</span>
+      </div>
+    </section>
+
+    <!-- Ongoing Research & Publications -->
+    <section id="publications">
+      <h2>Research Projects &amp; Publications</h2>
+      <div class="pub-list">
+
+        <!-- Ongoing Work 1 -->
+        <article class="pub-item featured">
+          <div class="pub-title">
+            <a href="./invertible-flow-filtering/">Invertible Flow Filtering: Bayesian State Tracking from Degraded Image Streams</a>
+          </div>
+          <div class="pub-authors">
+            <strong>Jinnan He</strong>, L. Cao, Naichen Shi
+          </div>
+          <div class="pub-venue">
+            <span class="status-badge">Manuscript in Preparation</span>
+          </div>
+          <p class="pub-summary">
+            A Bayesian filtering framework using invertible flow models to track latent states from degraded image sequences without per-frame Langevin sampling or temperature tuning, validated across discrete/continuous benchmarks and clinical tumour MRI.
+          </p>
+          <div class="pub-links">
+            <a class="btn btn-primary" href="./invertible-flow-filtering/">Project Page</a>
+            <!-- 论文上传 arXiv 后，取消注释并填入链接 -->
+            <!-- <a class="btn" href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank">arXiv</a> -->
+          </div>
+        </article>
+
+        <!-- Ongoing Work 2 -->
+        <article class="pub-item featured">
+          <div class="pub-title">
+            <a href="./ic-genfix/">IC-GenFix: Incumbent-Conditioned Generative Fixing for Primal-Hard Mixed-Integer Optimization</a>
+          </div>
+          <div class="pub-authors">
+            <strong>Jinnan He</strong>, J. Lv, Naichen Shi
+          </div>
+          <div class="pub-venue">
+            <span class="status-badge">Work in Progress</span>
+          </div>
+          <p class="pub-summary">
+            A hybrid diffusion-and-solver framework that conditions on an inexpensive feasible incumbent to propose joint binary variable fixings, achieving 1.3–1.8&times; median end-to-end speedups across two problem domains.
+          </p>
+          <div class="pub-links">
+            <a class="btn btn-primary" href="./ic-genfix/">Project Page</a>
+          </div>
+        </article>
+
+        <!-- Published 1 -->
+        <article class="pub-item">
+          <div class="pub-title">
+            DP-UOTM: A Differentially Private Unbalanced Optimal Transport Based Approach for High Quality Medical Image Synthesis
+          </div>
+          <div class="pub-authors">
+            <strong>Jinnan He</strong>, A. Ran, F. Yuan, Wai Kin (Victor) Chan
+          </div>
+          <div class="pub-venue">
+            INFORMS International Conference on Service Science (pp. 90–103), Springer Nature Switzerland, 2026
+          </div>
+          <div class="pub-links">
+            <!-- 如有论文 DOI 或 Springer 链接可在此取消注释补充 -->
+            <!-- <a class="btn" href="https://doi.org/..." target="_blank">Paper</a> -->
+          </div>
+        </article>
+
+        <!-- Published 2 -->
+        <article class="pub-item">
+          <div class="pub-title">
+            A Noise Redistribution Model for Publishing Time Series of Classification Task
+          </div>
+          <div class="pub-authors">
+            A. Ran, <strong>Jinnan He</strong>, X. Ren, Wai Kin (Victor) Chan
+          </div>
+          <div class="pub-venue">
+            10th International Conference on Big Data Analytics (ICBDA), pp. 257–262, IEEE, 2025
+          </div>
+        </article>
+
+        <!-- Published 3 -->
+        <article class="pub-item">
+          <div class="pub-title">
+            Optimizing Privacy, Utility, and Efficiency in a Constrained Multi-Objective Federated Learning Framework
+          </div>
+          <div class="pub-authors">
+            Y. Kang, H. Gu, X. Tang, Y. He, Y. Zhang, <strong>Jinnan He</strong>, et al., Q. Yang
+          </div>
+          <div class="pub-venue">
+            ACM Transactions on Intelligent Systems and Technology (TIST), 15(6), 1–33, 2024
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Education & Experience -->
+    <section id="background">
+      <h2>Education &amp; Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-main">
+            <div class="timeline-title">Northwestern University (Remote)</div>
+            <div class="timeline-sub">Research Collaborator · Advisor: Prof. Naichen Shi</div>
+          </div>
+          <div class="timeline-date">Jul 2025 – Present</div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-main">
+            <div class="timeline-title">ByteDance – TikTok LIVE</div>
+            <div class="timeline-sub">Algorithm Engineer, Recommendation Systems · Shenzhen, China</div>
+          </div>
+          <div class="timeline-date">Jul 2025 – Jul 2026</div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-main">
+            <div class="timeline-title">Tsinghua University</div>
+            <!-- 学位名称可按最终确认结果与 CV 同步调整 -->
+            <div class="timeline-sub">Graduate Degree in Data Science and Information Technology · GPA: 3.93/4.00</div>
+          </div>
+          <div class="timeline-date">Sep 2022 – Jun 2025</div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-main">
+            <div class="timeline-title">Sun Yat-sen University</div>
+            <div class="timeline-sub">B.S. in Statistics · GPA: 3.70/4.00</div>
+          </div>
+          <div class="timeline-date">Sep 2018 – Jun 2022</div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-main">
+            <div class="timeline-title">University of California, Berkeley</div>
+            <div class="timeline-sub">Visiting Student (CS61B Data Structures, CS188 Intro to AI)</div>
+          </div>
+          <div class="timeline-date">Jan 2020 – Mar 2020</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Jinnan He</span>
+      <span>Last updated: November 2026</span>
+    </footer>
+  </div>
+</body>
+</html>

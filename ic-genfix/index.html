@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IC-GenFix | Jinnan He</title>
+  <meta name="description" content="Project page for IC-GenFix: Incumbent-Conditioned Generative Fixing for Primal-Hard Mixed-Integer Optimization." />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <div class="container">
+    <nav class="top-nav">
+      <a class="brand" href="../">&larr; Jinnan He</a>
+      <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#method">Method</a>
+        <a href="#results">Preliminary Results</a>
+      </div>
+    </nav>
+
+    <!-- Project Header -->
+    <header class="project-header">
+      <h1>IC-GenFix: Incumbent-Conditioned Generative Fixing for Primal-Hard Mixed-Integer Optimization</h1>
+      <!-- 请将 J. Lv 替换为完整英文姓名（如确认后） -->
+      <div class="project-authors">
+        <strong>Jinnan He</strong><sup>1</sup>, J. Lv<sup>2</sup>, Naichen Shi<sup>2</sup>
+      </div>
+      <div class="project-affiliations">
+        <sup>1</sup>Tsinghua University &nbsp;&middot;&nbsp; <sup>2</sup>Northwestern University
+      </div>
+      <div>
+        <span class="status-badge">Work in Progress &middot; Preliminary Results</span>
+      </div>
+
+      <div class="project-actions">
+        <!-- 写完稿件并上传 arXiv 后，删除下面这行 span，取消注释 a 标签并替换为真实 arXiv URL -->
+        <span class="btn btn-disabled">Manuscript in Progress</span>
+        <!-- <a class="btn btn-primary" href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank">arXiv Preprint</a> -->
+        <!-- <a class="btn" href="https://github.com/YOUR_USERNAME/ic-genfix" target="_blank">Code</a> -->
+        <a class="btn" href="mailto:jinnanhe25@gmail.com">Contact Author</a>
+      </div>
+    </header>
+
+    <div class="callout">
+      <strong>Status Note:</strong> This is an ongoing research project with preliminary experimental results. Additional problem benchmarks, ablation studies, and the full manuscript are currently under development and will be linked here once available.
+    </div>
+
+    <!-- Overview -->
+    <section id="overview">
+      <h2>Overview</h2>
+      <p>
+        Finding high-quality primal solutions quickly is a major bottleneck in large-scale, primal-hard mixed-integer optimization (MIO). While learning-based predict-and-fix approaches can accelerate exact solvers, unconditional or purely supervised predictions often struggle to maintain feasibility or capture joint correlations among binary decision variables.
+      </p>
+      <p>
+        We develop <strong>IC-GenFix</strong>, a hybrid generative optimization framework that conditions a diffusion model on an inexpensive feasible incumbent solution to propose joint binary variable assignments, followed by exact-solver completion over the remaining unfixed variables.
+      </p>
+    </section>
+
+    <!-- Method -->
+    <section id="method">
+      <h2>Framework &amp; Evaluation Protocol</h2>
+      <ul class="bullet-list">
+        <li>
+          <strong>Incumbent-Conditioned Diffusion Proposal:</strong> Uses a low-cost feasible incumbent to guide a conditional diffusion model in generating correlated binary assignments.
+        </li>
+        <li>
+          <strong>Exact-Solver Subproblem Completion:</strong> Fixes high-confidence binary variables and delegates the reduced subproblem to an exact MIO solver to guarantee feasibility and solution quality.
+        </li>
+        <li>
+          <strong>Strict End-to-End Runtime Accounting:</strong> Evaluates total wall-clock time—including incumbent generation, diffusion inference, and solver completion—against both cold-start and warm-start solver baselines, while systematically studying feasibility under aggressive variable fixing.
+        </li>
+      </ul>
+
+    </section>
+
+    <!-- Preliminary Results -->
+    <section id="results">
+      <h2>Preliminary Results</h2>
+      <p>
+        Across two mixed-integer optimization problem domains, IC-GenFix demonstrates consistent end-to-end acceleration over standard cold- and warm-start solver baselines using the lowest-cost usable incumbent:
+      </p>
+      <ul class="bullet-list">
+        <li>
+          <strong>Win Rate:</strong> Matches the reference solver's solution quality faster on <strong>74–76% of test instances</strong> across both domains.
+        </li>
+        <li>
+          <strong>End-to-End Speedup:</strong> Achieves <strong>1.3–1.8&times; median end-to-end speedups</strong> (accounting for incumbent generation, diffusion inference, and exact-solver completion).
+        </li>
+      </ul>
+      <!-- 后续准备好框架图或各问题域结果表时，可在此添加 <div class="figure-box"> 或 <table> -->
+    </section>
+
+    <footer>
+      <span><a href="../">&larr; Back to Jinnan He's Homepage</a></span>
+      <span>Last updated: November 2026</span>
+    </footer>
+  </div>
+</body>
+</html>

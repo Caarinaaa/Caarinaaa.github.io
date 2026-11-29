@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invertible Flow Filtering | Jinnan He</title>
+  <meta name="description" content="Project page for Invertible Flow Filtering: Bayesian state tracking from degraded image streams." />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <div class="container">
+    <nav class="top-nav">
+      <a class="brand" href="../">&larr; Jinnan He</a>
+      <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#method">Method</a>
+        <a href="#results">Preliminary Results</a>
+      </div>
+    </nav>
+
+    <!-- Project Header -->
+    <header class="project-header">
+      <h1>Invertible Flow Filtering: Bayesian State Tracking from Degraded Image Streams</h1>
+      <!-- 请将 L. Cao 替换为完整英文姓名（如确认后） -->
+      <div class="project-authors">
+        <strong>Jinnan He</strong><sup>1</sup>, L. Cao<sup>2</sup>, Naichen Shi<sup>2</sup>
+      </div>
+      <div class="project-affiliations">
+        <sup>1</sup>Tsinghua University &nbsp;&middot;&nbsp; <sup>2</sup>Northwestern University
+      </div>
+      <div>
+        <span class="status-badge">Manuscript in Preparation</span>
+      </div>
+
+      <div class="project-actions">
+        <!-- 写完稿件并上传 arXiv 后，删除下面这行 span，取消注释 a 标签并替换为真实 arXiv URL -->
+        <span class="btn btn-disabled">arXiv (Coming Soon)</span>
+        <!-- <a class="btn btn-primary" href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank">arXiv Preprint</a> -->
+        <!-- <a class="btn" href="https://github.com/YOUR_USERNAME/invertible-flow-filtering" target="_blank">Code</a> -->
+        <a class="btn" href="mailto:jinnanhe25@gmail.com">Contact Author</a>
+      </div>
+    </header>
+
+    <div class="callout">
+      <strong>Status Note:</strong> The full manuscript is currently in preparation. This project page summarizes the problem setting, methodology, and key empirical results; the arXiv link and code repository will be added here upon completion.
+    </div>
+
+    <!-- Abstract / Overview -->
+    <section id="overview">
+      <h2>Overview</h2>
+      <p>
+        Online state tracking from high-dimensional, degraded image streams poses significant challenges for classical filtering methods, especially when latent dynamics and observation models are nonlinear, non-Gaussian, or multimodal. Recent generative Bayesian filtering approaches often rely on iterative per-frame Langevin sampling and sensitive temperature tuning, which can degrade accuracy and efficiency under varying corruption levels.
+      </p>
+      <p>
+        We propose <strong>Invertible Flow Filtering</strong>, a Bayesian filtering formulation built on flow-based generative models. By exploiting the invertibility of the observation model, our method recovers latent representations directly without per-frame Langevin dynamics or manual temperature tuning, while adapting likelihood evaluation to per-frame noise levels.
+      </p>
+    </section>
+
+    <!-- Method -->
+    <section id="method">
+      <h2>Key Contributions &amp; Method</h2>
+      <ul class="bullet-list">
+        <li>
+          <strong>Invertible Bayesian Filtering Formulation:</strong> Exploits the observation model's invertibility to map degraded image frames to latent variables directly, eliminating per-frame Langevin sampling and temperature hyperparameter tuning.
+        </li>
+        <li>
+          <strong>Noise-Adaptive Likelihood via Intermediate Flow Marginals:</strong> Establishes a theoretical connection between corrupted observations and intermediate-time flow marginals under the assumed noise model, enabling a per-frame noise estimator for adaptive likelihood evaluation.
+        </li>
+        <li>
+          <strong>Discrete &amp; Continuous State Tracking:</strong> Supports both discrete-state classification tracking and continuous-state estimation across diverse noise regimes.
+        </li>
+      </ul>
+
+    </section>
+
+    <!-- Preliminary Results -->
+    <section id="results">
+      <h2>Key Experimental Results</h2>
+      <p>
+        We validate Invertible Flow Filtering across four datasets spanning both discrete and continuous latent states, including benchmark image sequences (e.g., CIFAR-10) and clinical tumour MRI data.
+      </p>
+      <ul class="bullet-list">
+        <li>
+          <strong>CIFAR-10 Sequence Tracking:</strong> Improves sequence accuracy by <strong>13–27 percentage points</strong> over generative Bayesian filtering baselines across all tested noise levels.
+        </li>
+        <li>
+          <strong>Robustness Across Noise Levels:</strong> Per-frame noise estimation enables stable likelihood weighting without per-noise-level temperature retuning.
+        </li>
+        <li>
+          <strong>Clinical Tumour MRI Tracking:</strong> Demonstrates effective continuous-state tracking on real-world medical imaging sequences.
+        </li>
+      </ul>
+      <!-- 后续准备好方法框图或实验结果表时，可在此添加 <div class="figure-box"> 或 <table> -->
+    </section>
+
+    <footer>
+      <span><a href="../">&larr; Back to Jinnan He's Homepage</a></span>
+      <span>Last updated: November 2026</span>
+    </footer>
+  </div>
+</body>
+</html>
